@@ -112,6 +112,15 @@ Run `nvim --headless +qa` for a startup smoke test and `:checkhealth blink.cmp`
 for completion diagnostics. Python requires Pyright; C/C++ requires clangd and
 accurate compilation flags as described above.
 
+## Markdown rendering
+
+`render-markdown.nvim` (`lua/miller/plugins/markdown.lua`) renders headings, code
+blocks, tables, lists and checkboxes in place in markdown buffers. The cursor line
+shows raw markdown for editing. `<leader>mp` toggles rendering. It needs the
+`markdown` and `markdown_inline` treesitter parsers, and a Nerd Font for the icons.
+`:checkhealth render-markdown` warns about the optional `html`, `latex` and `yaml`
+parsers, which are only used for HTML comments, LaTeX math and front matter.
+
 ## VS Code
 
 When `vim.g.vscode` is set (vscode-neovim), only `lua/miller/vscode.lua` is loaded and

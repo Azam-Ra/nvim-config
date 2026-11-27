@@ -6,7 +6,7 @@ return {
     config = function()
       require'nvim-treesitter'.setup {
         -- A list of parser names, or "all" (the listed parsers MUST always be installed)
-        ensure_installed = { "c", "cpp", "lua", "vim", "markdown", "python", "bash" },
+        ensure_installed = { "c", "cpp", "lua", "vim", "markdown", "markdown_inline", "python", "bash" },
 
         -- Install parsers synchronously (only applied to `ensure_installed`)
         -- sync_install = false,
